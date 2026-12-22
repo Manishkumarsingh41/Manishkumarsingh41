@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 0 150 46" width="150" height="46" role="img" aria-label="Live AI demo">
+<title>Live AI demo</title>
+<defs></defs>
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"DejaVu Sans Mono","Liberation Mono","Courier New",monospace}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<path d="M9 1H145V31L137 39H1V9Z" fill="#FFCC59" stroke="#FFCC59" stroke-width="1.5"/><text x="73" y="25" font-size="14.5" fill="#05030F" font-weight="700" text-anchor="middle" xml:space="preserve">Live AI demo</text>
+</svg>

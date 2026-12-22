@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 30" width="1000" height="30" aria-hidden="true">
+<defs><linearGradient id="g"><stop offset="0" stop-color="#7A4BF7" stop-opacity="0"/><stop offset=".5" stop-color="#7A4BF7"/><stop offset="1" stop-color="#7A4BF7" stop-opacity="0"/></linearGradient></defs>
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"DejaVu Sans Mono","Liberation Mono","Courier New",monospace}.run{transform:translateX(-200px);animation:run 5s linear infinite}@keyframes run{to{transform:translateX(1000px)}}.on{animation:on 2.2s infinite}@keyframes on{50%{opacity:.35}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<path d="M0 15H446M554 15H1000" stroke="#9C90C4" stroke-opacity=".45"/><rect class="run" y="14" width="160" height="2" fill="url(#g)"/><path d="M460 15l11-7 11 7-11 7zM518 15l11-7 11 7-11 7z" fill="none" stroke="#7A4BF7" stroke-width="1.5"/><path class="on" d="M489 15l11-7 11 7-11 7z" fill="#FFCC59"/>
+</svg>
