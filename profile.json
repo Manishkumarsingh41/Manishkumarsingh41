@@ -1,0 +1,118 @@
+{
+  "username": "Manishkumarsingh41",
+  "name": "Manish Kumar Singh",
+  "name_lines": ["Manish", "Kumar Singh"],
+  "headline": "AI Engineer | Machine Learning | Generative AI | Python",
+  "headline_short": ["AI Engineer | Machine Learning", "Generative AI | Python"],
+  "pitch": "I build complete AI systems, from data to deployment.",
+  "status": "OPEN TO WORK",
+  "theme": "space",
+  "since": "2021",
+
+  "ticker": [
+    "60 → 49 SATELLITES",
+    "72% → 99.96% COVERAGE",
+    "55.2% → 100% SAFE LANDINGS",
+    "400+ DSA PROBLEMS",
+    "PUBLISHED ON SSRN",
+    "OPEN TO WORK"
+  ],
+
+  "terminal": [
+    { "cmd": "whoami", "out": ["Manish Kumar Singh, AI Engineer"] },
+    { "cmd": "./evaluate --agent ppo --episodes 200", "out": [["safe landings", "200 / 200"], ["mean landing error", "0.74 m"]] },
+    { "cmd": "./optimize --satellites", "out": [["satellites needed", "60 → 49"], ["ground coverage", "72% → 99.96%"]] },
+    { "cmd": "cat status.txt", "out": [["open to work", "immediate joining"]] }
+  ],
+  "neofetch": [
+    ["focus", "RL, RAG, LLM agents"],
+    ["models", "PyTorch, TensorFlow"],
+    ["agents", "LangChain, LangGraph"],
+    ["backend", "FastAPI, Flask"],
+    ["deploy", "Docker, AWS, GCP"]
+  ],
+
+  "identity": [
+    ["name", "Manish Kumar Singh"],
+    ["role", "AI Engineer"],
+    ["degree", "B.E. AI and Data Science"],
+    ["college", "RNS Institute of Technology"],
+    ["graduated", "May 2026, Bengaluru"]
+  ],
+  "availability": {
+    "roles": ["AI / GenAI / ML Engineer,", "Data Scientist, Data Analyst"],
+    "rows": [
+      ["joining", "immediate"],
+      ["relocate", "open"],
+      ["mode", "office, hybrid or remote"]
+    ]
+  },
+
+  "missions": [
+    {
+      "file": "mission-satellites", "scene": "satellites", "title": "SATELLITE NETWORK", "cta": "see code ↗",
+      "metrics": [["satellites needed", "60", "49"], ["ground coverage", "72%", "99.96%"]],
+      "note": "Designed by a genetic algorithm"
+    },
+    {
+      "file": "mission-rocket", "scene": "rocket", "title": "ROCKET LANDING", "cta": "watch live ↗",
+      "metrics": [["safe landings, new reward", "55.2%", "100%"], ["error using satellite data", "7.51 m", "0.14 m"]],
+      "note": "Flown by a PPO agent in my simulator"
+    }
+  ],
+
+  "projects": [
+    { "file": "project-contextengine", "title": "ContextEngine", "sub": "AI knowledge workspace",
+      "text": "Answers questions about your documents and GitHub repos, with citations. Four agents handle multi-step tasks.",
+      "tags": ["FastAPI", "LangChain", "ChromaDB", "Docker"] },
+    { "file": "project-luminapath", "title": "LuminaPath", "sub": "Retinal disease detection",
+      "text": "CNN trained on 36,000+ OCT images. Accuracy improved from 63% to 84%, with PDF reports.",
+      "tags": ["TensorFlow", "CNN", "Streamlit", "Flask"] },
+    { "file": "project-talentscout", "title": "Talent Market Scout", "sub": "AI agent for hiring research",
+      "text": "Searches live job postings and writes a brief on demand, pay and skills. Asks when a request is unclear.",
+      "tags": ["LangGraph", "Gemini", "FastAPI"] },
+    { "file": "project-nfl", "title": "NFL Big Data Bowl 2026", "sub": "New defensive coverage metric",
+      "text": "Created the Air-Time Defense Closure (ATDC) metric. Kaggle notebook: 16+ upvotes, 487+ views.",
+      "tags": ["Python", "Pandas", "NumPy"] },
+    { "file": "project-curalink", "title": "CuraLink", "sub": "AI medical research assistant",
+      "text": "Retrieves, ranks and summarizes research papers and clinical trials.",
+      "tags": ["MERN", "Hugging Face", "PubMed API"] },
+    { "file": "project-stocklens", "title": "StockLensAI", "sub": "Stock analysis and forecasting",
+      "text": "Combines news sentiment with time series forecasting.",
+      "tags": ["FinBERT", "Prophet", "Python"] }
+  ],
+
+  "research": {
+    "number": "60.26%", "caption": ["faster memory sync", "than a full sync"],
+    "title": "ECHO-7", "text": "A local-first personal AI architecture with 7-day rolling memory.",
+    "foot": "Published on SSRN, ID 7254322"
+  },
+  "achievements": [
+    ["1st place and Best Project", "RNSIT Open House 2023, 60+ teams"],
+    ["400+ DSA problems", "LeetCode, 50 and 100-day streaks"],
+    ["AI/ML Engineer certificate", "Micro1, April 2026"]
+  ],
+
+  "stack": [
+    { "file": "stack-ai", "title": "AI STACK", "rows": [
+      ["Models", ["PyTorch", "TensorFlow", "Scikit-learn", "XGBoost"]],
+      ["LLMs", ["LangChain", "LangGraph", "Transformers", "RAG", "FAISS", "ChromaDB"]],
+      ["RL", ["PPO", "SAC", "Genetic Algorithm"]],
+      ["Also", ["NLP", "Computer Vision", "Fine Tuning"]] ] },
+    { "file": "stack-build", "title": "BUILD STACK", "rows": [
+      ["Code", ["Python", "SQL", "R", "Bash", "C++"]],
+      ["Backend", ["FastAPI", "Flask", "REST APIs"]],
+      ["Deploy", ["Docker", "Compose", "CI/CD", "AWS", "GCP"]],
+      ["Data", ["Pandas", "NumPy", "Power BI", "Tableau", "Matplotlib", "Seaborn"]] ] }
+  ],
+
+  "buttons": [
+    ["btn-portfolio", "Portfolio", true],
+    ["btn-demo", "Live AI demo", true],
+    ["btn-linkedin", "LinkedIn", false],
+    ["btn-email", "Email", false]
+  ],
+
+  "footer": "OPEN TO WORK. LET'S BUILD SOMETHING.",
+  "hide_languages": ["Cython"]
+}
