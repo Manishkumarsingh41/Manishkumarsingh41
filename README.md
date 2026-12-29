@@ -1,5 +1,15 @@
 <div align="center">
 
+## [Zero Load](https://0load.pages.dev)
+
+**119 free tools that run in your browser and never upload your data. Open it and start in seconds.**
+
+[Open Zero Load](https://0load.pages.dev) | [Source code](https://github.com/Manishkumarsingh41/zero-load)
+
+</div>
+
+<div align="center">
+
 <a href="https://manishkumarsingh41.github.io/myportfolio/"><picture><source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Manishkumarsingh41/Manishkumarsingh41/main/assets/header-phone.svg"><img src="assets/header.svg" width="100%" alt="Manish Kumar Singh. AI Engineer, Machine Learning, Generative AI, Python. I build complete AI systems, from data to deployment. Open to work."></picture></a>
 
 <a href="https://manishkumarsingh41.github.io/myportfolio/"><img src="assets/btn-portfolio.svg" width="150" alt="Portfolio"></a>
