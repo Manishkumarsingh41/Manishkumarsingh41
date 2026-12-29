@@ -1,15 +1,5 @@
 <div align="center">
 
-## [Zero Load](https://0load.pages.dev)
-
-**119 free tools that run in your browser and never upload your data. Open it and start in seconds.**
-
-[Open Zero Load](https://0load.pages.dev) | [Source code](https://github.com/Manishkumarsingh41/zero-load)
-
-</div>
-
-<div align="center">
-
 <a href="https://manishkumarsingh41.github.io/myportfolio/"><picture><source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Manishkumarsingh41/Manishkumarsingh41/main/assets/header-phone.svg"><img src="assets/header.svg" width="100%" alt="Manish Kumar Singh. AI Engineer, Machine Learning, Generative AI, Python. I build complete AI systems, from data to deployment. Open to work."></picture></a>
 
 <a href="https://manishkumarsingh41.github.io/myportfolio/"><img src="assets/btn-portfolio.svg" width="150" alt="Portfolio"></a>
@@ -24,6 +14,7 @@
 
 <img src="assets/divider.svg" width="100%" alt="">
 
+<a href="https://0load.pages.dev"><img src="assets/project-zeroload.svg" width="412" alt="Zero Load: 139 free browser tools that never upload your data, try it live"></a>
 <a href="https://manishkumarsingh41.github.io/myportfolio/#landing"><img src="assets/mission-rocket.svg" width="412" alt="Rocket landing AI, watch it live. Safe landings after a new reward: 55.2% to 100%. Landing error using satellite data: 7.51 m to 0.14 m."></a>
 <a href="https://github.com/Manishkumarsingh41/autonomous-space-systems-ai"><img src="assets/mission-satellites.svg" width="412" alt="Satellite network design, see the code. Satellites needed: 60 to 49. Ground coverage: 72% to 99.96%."></a>
 <a href="https://github.com/Manishkumarsingh41/ContextEngine"><img src="assets/project-contextengine.svg" width="412" alt="ContextEngine: AI knowledge workspace with cited answers"></a>
@@ -60,6 +51,10 @@ I build complete AI systems, from data and model training to APIs and deployment
 **Open to work:** AI Engineer, Generative AI Engineer, Machine Learning Engineer, Data Scientist and Data Analyst roles. Immediate joining, open to relocation; office, hybrid or remote.
 
 [Portfolio](https://manishkumarsingh41.github.io/myportfolio/) | [LinkedIn](https://www.linkedin.com/in/manish-kumar-singh-5a8162214/) | [Email](mailto:singhmanishofficial102@gmail.com) | [LeetCode](https://leetcode.com/u/Manishkumarsingh41/) | [Kaggle](https://www.kaggle.com/manish5323) | [Salesforce Trailblazer](https://www.salesforce.com/trailblazer/zbu9knbd0h0j89axxn)
+
+### Zero Load
+
+139 free AI, PDF, image, video, Excel and PPT tools that run fully in your browser and never upload your data. [Try Zero Load live](https://0load.pages.dev) or [see the code](https://github.com/Manishkumarsingh41/zero-load).
 
 ### Autonomous Space Systems AI
 
