@@ -14,10 +14,10 @@
 
 <img src="assets/divider.svg" width="100%" alt="">
 
-<a href="https://0load.pages.dev"><img src="assets/project-zeroload.svg" width="412" alt="Zero Load: 139 free browser tools that never upload your data, try it live"></a>
-<a href="https://manishkumarsingh41.github.io/myportfolio/#landing"><img src="assets/mission-rocket.svg" width="412" alt="Rocket landing AI, watch it live. Safe landings after a new reward: 55.2% to 100%. Landing error using satellite data: 7.51 m to 0.14 m."></a>
+<a href="https://0load.pages.dev"><img src="assets/project-zeroload.svg" width="412" alt="Zero Load: 272 free browser tools that never upload your data, try it live"></a>
+<a href="https://rocket-landing-ai.pages.dev"><img src="assets/mission-rocket.svg" width="412" alt="Rocket landing AI, watch it live. Safe landings after a new reward: 55.2% to 100%. Landing error using satellite data: 7.51 m to 0.14 m."></a>
 <a href="https://github.com/Manishkumarsingh41/autonomous-space-systems-ai"><img src="assets/mission-satellites.svg" width="412" alt="Satellite network design, see the code. Satellites needed: 60 to 49. Ground coverage: 72% to 99.96%."></a>
-<a href="https://github.com/Manishkumarsingh41/ContextEngine"><img src="assets/project-contextengine.svg" width="412" alt="ContextEngine: AI knowledge workspace with cited answers"></a>
+<a href="https://contextengine.pages.dev"><img src="assets/project-contextengine.svg" width="412" alt="ContextEngine: AI knowledge workspace with cited answers"></a>
 <a href="https://github.com/Manishkumarsingh41/LuminaPath-Ai-Retinal-Disease-Detection"><img src="assets/project-luminapath.svg" width="412" alt="LuminaPath: retinal disease detection, accuracy improved from 63% to 84%"></a>
 <a href="https://github.com/Manishkumarsingh41/talent-market-scout"><img src="assets/project-talentscout.svg" width="412" alt="Talent Market Scout: AI agent for hiring research"></a>
 <a href="https://github.com/Manishkumarsingh41/NFL-BigDataBowl-2026-Analytics"><img src="assets/project-nfl.svg" width="412" alt="NFL Big Data Bowl 2026: a new defensive coverage metric"></a>
@@ -54,7 +54,7 @@ I build complete AI systems, from data and model training to APIs and deployment
 
 ### Zero Load
 
-139 free AI, PDF, image, video, Excel and PPT tools that run fully in your browser and never upload your data. [Try Zero Load live](https://0load.pages.dev) or [see the code](https://github.com/Manishkumarsingh41/zero-load).
+272 free AI, PDF, image, video, Excel, PPT and live camera tools that run fully in your browser and never upload your data. [Try Zero Load live](https://0load.pages.dev) or [see the code](https://github.com/Manishkumarsingh41/zero-load).
 
 ### Autonomous Space Systems AI
 
